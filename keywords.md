@@ -15,7 +15,7 @@ Ordered by search demand and buyer intent. Do not reorder checked items.
 - [x] losing erection when putting on a condom | 2026-11-23 | losing-erection-when-putting-on-a-condom
 - [x] can anxiety cause erectile dysfunction | 2026-11-25 | can-anxiety-cause-erectile-dysfunction
 - [x] what to say to your partner about performance anxiety | 2026-11-27 | what-to-say-to-your-partner-about-performance-anxiety
-- [ ] does nofap cure erectile dysfunction
+- [x] does nofap cure erectile dysfunction | 2026-12-01 | does-nofap-cure-erectile-dysfunction
 - [ ] performance anxiety in young men
 - [ ] how long does performance anxiety last
 - [ ] performance anxiety vs erectile dysfunction
