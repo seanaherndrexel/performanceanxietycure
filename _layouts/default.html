@@ -71,7 +71,7 @@
     <p class="small">The information on this site is educational and is not medical advice. Talk to your doctor about any health concern or before taking any medication. © {{ site.time | date: "%Y" }} {{ site.author }}.</p>
   </div>
 </footer>
-<a class="sticky-buy" href="{% if page.url == "/" %}#order{% else %}/buy/{% endif %}">Get instant access for ${{ site.price_ebook }}</a>
-{% include popup.html %}
+{% unless page.no_offer %}<a class="sticky-buy" href="{% if page.url == "/" %}#order{% else %}/buy/{% endif %}">Get instant access for ${{ site.price_ebook }}</a>
+{% include popup.html %}{% endunless %}
 </body>
 </html>
