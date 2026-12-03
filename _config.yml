@@ -6,8 +6,8 @@ lang: en_US
 author: Sean Stephens
 book_title: The Performance Anxiety Cure
 book_subtitle: A Proven Action Plan for Men to Finally Enjoy Sex Without Performance Anxiety
-# Swap for the book's direct Amazon link (https://www.amazon.com/dp/ASIN) once the listing is live.
-buy_url: https://www.amazon.com/s?k=The+Performance+Anxiety+Cure+Sean+Stephens
+# The book is not on Amazon yet. Keep this on /buy/ until a real https://www.amazon.com/dp/ASIN listing exists.
+buy_url: /buy/
 
 # Direct sales (Stripe Payment Links). Amazon list prices: Kindle $9.99 (top of the 70% royalty band), paperback $16.99, audiobook $16.99. Site bundle (eBook + audiobook + board + newsletter) $14.99; visit popup 15% off = $12.74.
 stripe_ebook: https://buy.stripe.com/9B69AT0XLcMa4C63v24AU0e
