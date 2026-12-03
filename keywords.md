@@ -16,7 +16,7 @@ Ordered by search demand and buyer intent. Do not reorder checked items.
 - [x] can anxiety cause erectile dysfunction | 2026-11-25 | can-anxiety-cause-erectile-dysfunction
 - [x] what to say to your partner about performance anxiety | 2026-11-27 | what-to-say-to-your-partner-about-performance-anxiety
 - [x] does nofap cure erectile dysfunction | 2026-12-01 | does-nofap-cure-erectile-dysfunction
-- [ ] performance anxiety in young men
+- [x] performance anxiety in young men | 2026-12-03 | performance-anxiety-in-young-men
 - [ ] how long does performance anxiety last
 - [ ] performance anxiety vs erectile dysfunction
 - [ ] supplements for performance anxiety do they work
