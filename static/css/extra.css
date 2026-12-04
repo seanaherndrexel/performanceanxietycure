@@ -32,3 +32,10 @@
 
 @media (max-width:900px){.signup-inner{grid-template-columns:1fr}}
 @media (max-width:560px){.signup-form{grid-template-columns:1fr}}
+.story-form{display:grid;gap:10px}
+.story-form label{font-weight:600}
+.story-form input[type=text],.story-form input[type=email],.story-form textarea{font:inherit;font-size:17px;padding:14px 16px;border:1px solid #c9cfdc;border-radius:10px;background:#fff;width:100%;box-sizing:border-box}
+.story-form input:focus,.story-form textarea:focus{outline:2px solid var(--blue);border-color:var(--blue)}
+.story-form .story-check{font-weight:400;display:flex;gap:10px;align-items:flex-start;margin:6px 0 10px}
+.story-form .story-check input{margin-top:5px;width:18px;height:18px}
+.story-form button{border:0;cursor:pointer;justify-self:start}
