@@ -17,7 +17,7 @@ Ordered by search demand and buyer intent. Do not reorder checked items.
 - [x] what to say to your partner about performance anxiety | 2026-11-27 | what-to-say-to-your-partner-about-performance-anxiety
 - [x] does nofap cure erectile dysfunction | 2026-12-01 | does-nofap-cure-erectile-dysfunction
 - [x] performance anxiety in young men | 2026-12-03 | performance-anxiety-in-young-men
-- [ ] how long does performance anxiety last
+- [x] how long does performance anxiety last | 2026-12-07 | how-long-does-performance-anxiety-last
 - [ ] performance anxiety vs erectile dysfunction
 - [ ] supplements for performance anxiety do they work
 - [ ] how to relax during sex
