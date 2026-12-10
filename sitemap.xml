@@ -1,0 +1,24 @@
+---
+layout: null
+sitemap: false
+---
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+{%- for doc in site.method %}{% unless doc.sitemap == false %}
+<url>
+<loc>{{ site.url }}{{ doc.url }}</loc>
+<lastmod>{{ doc.last_modified_at | default: doc.date | default: site.time | date_to_xmlschema }}</lastmod>
+</url>
+{%- endunless %}{% endfor %}
+{%- for post in site.posts %}{% unless post.sitemap == false %}
+<url>
+<loc>{{ site.url }}{{ post.url }}</loc>
+<lastmod>{{ post.last_modified_at | default: post.date | date_to_xmlschema }}</lastmod>
+</url>
+{%- endunless %}{% endfor %}
+{%- for page in site.html_pages %}{% unless page.sitemap == false or page.robots contains "noindex" or page.url contains "/get/" or page.url contains "/thanks/" or page.url == "/404.html" %}
+<url>
+<loc>{{ site.url }}{{ page.url | replace: "/index.html", "/" }}</loc>
+</url>
+{%- endunless %}{% endfor %}
+</urlset>
